@@ -1,0 +1,22 @@
+# Python / окружение
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+
+# сборки
+build/
+dist/
+*.spec
+
+# данные с регистратора и экспорт — в репозиторий не кладём (содержат трек и координаты)
+FAKE_SD/
+*.avi
+*.AVI
+*.mp4
+*.jpg
+*.bin
+tree*.txt
+ffprobe*.txt
