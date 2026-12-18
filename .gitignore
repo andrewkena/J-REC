@@ -1,0 +1,17 @@
+dist/
+build/
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.spec
+*.avi
+*.AVI
+*.mp4
+*.jpg
+*.bin
+*.csv
+*.gpx
+FAKE_SD/
